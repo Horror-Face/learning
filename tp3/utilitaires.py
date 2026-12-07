@@ -6,6 +6,7 @@ Vous pouvez y ajouter vos propres fonctions utilitaires, si vous le voulez.
 Auteur(s) : Maxime Faucher
 Date      : 26 novembre 2026
 """
+import csv
 
 from colorama import Fore, init
 
@@ -50,3 +51,21 @@ def lire_texte(message):
         print(Fore.RED + "Erreur : la saisie ne peut pas être vide.")
         texte = input(message).strip()
     return texte
+
+
+#======================main=====================
+# valide = False
+# menu = 0
+# while not valide:
+#     try:
+#         print("1 -")
+#         print("2 -")
+#         print("3 -")
+#         menu = input("qu'elle est votre choix ? :")
+#     except ValueError:
+#         print("erreur")
+#     if menu > 3 or menu < 1:
+#         print("wrong")
+#     else :
+#         valide = True
+# print(f"réussi, le choix ets {menu}")
