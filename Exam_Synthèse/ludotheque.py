@@ -3,7 +3,7 @@
 Complète chaque fonction marquée « À compléter ». Ne modifie pas les fonctions
 fournies (lire_entier et lire_texte). Renomme ce fichier ludotheque.py.
 
-Auteur : <ton nom>
+Auteur : Raphaël Desjardins
 """
 
 import json
@@ -41,7 +41,7 @@ def main():
         elif choix == 2:
             emprunter(jeux)
         elif choix == 3:
-            afficher_jeux_pour_groupe(jeux)
+            fonctionalité_bloque()
         elif choix == 4:
             afficher_emprunts_par_categorie(jeux)
 
@@ -77,10 +77,17 @@ def emprunter(jeu):
     Returns:
         bool: True si l'emprunt a été fait, False sinon.
     """
-    if jeu["exemplaires"] >= 1 :
-        jeu["exemplaires"]
+    exemplaires = jeu["exemplaires"]
+    if exemplaires >= 1:
+        jeu["exemplaires"] -= 1
+        jeu["empruntes"] += 1
         return True
-    return False
+    return False    
+
+    # if jeu["empruntes"] == 1 :
+    #     jeu["exemplaires"]
+    #     return True
+    # return False
 
 
 def formater_jeu(jeu):
@@ -146,10 +153,10 @@ def afficher_jeux(jeux):
         print("inventaire de jeu vide")
         return
 
-    separateur = "-" * 66
+    separateur = "-" * 90
     print()
     print(f"{'Code':<6}{'titre':<26}{'Catégorie':<14}"
-          f"{'joueur_max':>8}{'exemplaires':>5}{'empruntes':>10}")
+          f"{'joueurs_max':>14}{'exemplaires':>12}{'empruntes':>10}")
     print(separateur)
 
     total = 0
@@ -157,8 +164,8 @@ def afficher_jeux(jeux):
         disponibilite = disponibles(jeu)
         total += disponibilite
         print(f"{jeu['code']:<6}{jeu['titre']:<26}"
-              f"{jeu['categorie']:<14}{jeu['exemplaires']:>8.2f}"
-              f"{jeu['empruntes']:>5}{disponibilite:>10.2f}")
+              f"{jeu['categorie']:<14}{jeu['joueurs_max']:>12}"
+              f"{jeu['exemplaires']:>10}{jeu['empruntes']:>10.2f}")
 
     print(separateur)
     print(f"{'disponibilité :':<56}{total:>10.2f}")
@@ -175,9 +182,9 @@ def jeux_pour_groupe(jeux, nb_joueurs, seulement_disponibles=True):
             seulement_disponibles
     return pour_groupe
 
-def afficher_jeux_pour_groupe(jeux):
+def afficher_jeux_pour_groupe(jeux, nb_joueurs):
     """Demande la taille du groupe et affiche les jeux disponibles qui conviennent."""
-    pour_groupe = jeux_pour_groupe(jeux)
+    pour_groupe = jeux_pour_groupe(jeux, nb_joueurs)
     print()
     if len(pour_groupe) == 0:
         print("Aucun jeu pour groupe.")
@@ -186,6 +193,10 @@ def afficher_jeux_pour_groupe(jeux):
     print("Jeux pour groupe :")
     for jeu in pour_groupe:
         print(formater_jeu(jeu))
+        
+        
+def fonctionalité_bloque():
+    print("Fonctionnalité en dévelopement, veuiller attendre quelque mois")
 
 # ---------------------------------------------------------------------------
 # Partie G — Emprunts par catégorie
