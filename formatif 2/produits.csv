@@ -1,0 +1,11 @@
+code,nom,categorie,prix,quantite
+B01,Boule de verre peinte,Décorations,12.50,24
+B02,Guirlande lumineuse,Décorations,18.75,3
+C01,Chocolat chaud artisanal,Gourmandises,6.25,40
+C02,Sucre d'orge,Gourmandises,2.00,4
+C03,Biscuits au pain d'épices,Gourmandises,8.50,15
+T01,Tuque tricotée,Vêtements,24.00,7
+T02,Mitaines en laine,Vêtements,19.95
+A01,Bougie parfumée,Artisanat,14.00,2
+A02,Ange en bois sculpté,Artisanat,abc,10
+A03,Couronne de sapin,Artisanat,35.00,0

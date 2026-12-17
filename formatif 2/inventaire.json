@@ -1,0 +1,58 @@
+[
+    {
+        "code": "B01",
+        "nom": "Boule de verre peinte",
+        "categorie": "Décorations",
+        "prix": 12.5,
+        "quantite": 24
+    },
+    {
+        "code": "B02",
+        "nom": "Guirlande lumineuse",
+        "categorie": "Décorations",
+        "prix": 18.75,
+        "quantite": 3
+    },
+    {
+        "code": "C01",
+        "nom": "Chocolat chaud artisanal",
+        "categorie": "Gourmandises",
+        "prix": 6.25,
+        "quantite": 40
+    },
+    {
+        "code": "C02",
+        "nom": "Sucre d'orge",
+        "categorie": "Gourmandises",
+        "prix": 2.0,
+        "quantite": 4
+    },
+    {
+        "code": "C03",
+        "nom": "Biscuits au pain d'épices",
+        "categorie": "Gourmandises",
+        "prix": 8.5,
+        "quantite": 15
+    },
+    {
+        "code": "T01",
+        "nom": "Tuque tricotée",
+        "categorie": "Vêtements",
+        "prix": 24.0,
+        "quantite": 7
+    },
+    {
+        "code": "A01",
+        "nom": "Bougie parfumée",
+        "categorie": "Artisanat",
+        "prix": 14.0,
+        "quantite": 2
+    },
+    {
+        "code": "A03",
+        "nom": "Couronne de sapin",
+        "categorie": "Artisanat",
+        "prix": 35.0,
+        "quantite": 0
+    }
+]
