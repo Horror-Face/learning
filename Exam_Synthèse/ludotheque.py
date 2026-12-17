@@ -196,7 +196,7 @@ def afficher_jeux_pour_groupe(jeux, nb_joueurs):
         
         
 def fonctionalité_bloque():
-    print("Fonctionnalité en dévelopement, veuiller attendre quelque mois")
+    print("Fonctionnalité en développement, veuiller attendre quelque mois ou année")
 
 # ---------------------------------------------------------------------------
 # Partie G — Emprunts par catégorie
@@ -206,7 +206,7 @@ def emprunts_par_categorie(jeux):
     emprunt = {}
     for jeu in jeux:
         categorie = jeu["categorie"]
-        emprunt[categorie] = emprunt.get(categorie, 0) + emprunt(jeu)
+        emprunt[categorie] = emprunt.get(categorie, 0)
     return emprunt
 
 
